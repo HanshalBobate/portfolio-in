@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "404 · Page Not Found",
@@ -35,15 +34,15 @@ export default function NotFound() {
         </p>
 
         <div className="nf-actions">
-          <Link href="/" className="nf-btn primary">
+          <a href="/" className="nf-btn primary">
             Return to Cover →
-          </Link>
-          <Link href="/#key" className="nf-btn">
+          </a>
+          <a href="/#key" className="nf-btn">
             Browse Projects
-          </Link>
-          <Link href="/#contact" className="nf-btn">
+          </a>
+          <a href="/#contact" className="nf-btn">
             Contact
-          </Link>
+          </a>
         </div>
       </div>
     </main>
