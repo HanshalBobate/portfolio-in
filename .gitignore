@@ -6,3 +6,4 @@ tsconfig.tsbuildinfo
 *.log
 RAW_IMAGES
 RAW_IMAGES copy
+update_github.bat
