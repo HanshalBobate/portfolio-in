@@ -1259,8 +1259,8 @@
 .wild-note-slip {
   position: absolute;
   right: -18px;
-  bottom: -14px;
-  width: min(68%, 296px);
+  bottom: -18px;
+  width: min(76%, 320px);
   z-index: 4;
   transform: rotate(2.4deg);
   filter: drop-shadow(0 16px 28px rgba(0, 0, 0, 0.45));
@@ -1272,30 +1272,35 @@
 }
 .wild-note-text {
   position: absolute;
-  inset: 22% 28% 14% 12%;
+  inset: 16% 13% 30% 11%;
   display: flex;
   flex-direction: column;
   justify-content: center;
   color: #362d20;
   font-family: var(--hand);
+  overflow: visible;
+  white-space: normal;
 }
 .hand-head {
-  font: 400 0.64rem/1.2 var(--mono);
+  font: 400 0.62rem/1.2 var(--mono);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--rust);
-  margin-bottom: 0.28rem;
+  margin-bottom: 0.26rem;
 }
 .wild-note-text p {
-  font-size: 1.02rem;
-  line-height: 1.25;
-  margin: 0 0 0.25rem;
+  font-size: 0.96rem;
+  line-height: 1.22;
+  margin: 0 0 0.28rem;
 }
 .wild-note-text small {
+  display: block;
   font-family: var(--sans);
   font-size: 0.66rem;
-  line-height: 1.32;
+  line-height: 1.35;
   color: #4f4534;
+  white-space: normal;
+  overflow-wrap: break-word;
 }
 
 .spread-lead {
