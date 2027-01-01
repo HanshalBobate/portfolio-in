@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+tsconfig.tsbuildinfo
+.env*.local
+*.log
+RAW_IMAGES
+RAW_IMAGES copy
